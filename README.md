@@ -2,7 +2,7 @@
 
 Alon Levy, Dov Danon, Lior Wayn, Nathaniel Shimoni, Rimon Shy Molakandov, Amit H. Bermano
 
-[Project page](#) | [Paper](#) | [Weights](#)
+[Project page](https://gentection.github.io) | [Paper](#) | [Weights](https://huggingface.co/gentection/gentection)
 
 ![Teaser](assets/teaser.png)
 
@@ -100,6 +100,7 @@ You can use any detector by writing its output in this format.
 @article{gentection,
   author = {Levy, Alon and Danon, Dov and Wayn, Lior and Shimoni, Nathaniel and Shy Molakandov, Rimon and Bermano, Amit H.},
   title  = {Gentection: Generative Priors for Label-Free Multi-Sensor Detection},
+  year   = {2026},
 }
 ```
 
